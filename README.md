@@ -3,7 +3,7 @@
 ## Project Name: DevOps Capstone Project - Customer Accounts Service
 
 ## 📌 Project Overview
-This project implements a Customer Accounts microservice with full DevOps practices including:
+This project implements a Customer Accounts microservice with full DevOps practices including
 - RESTful API development
 - Automated testing with nosetests
 - CI/CD pipeline with GitHub Actions
